@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>خانه سبز — سبزیجات تازه</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --green-1: #0f5132;
+      --green-2: #2fa66a;
+      --muted: #6b7280;
+      --card-shadow: 0 8px 24px rgba(15,81,50,0.08);
+      --glass: rgba(255,255,255,0.6);
+      --accent: #e8f9ef;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;}
+    body{
+      margin:0;
+      font-family: 'Vazirmatn', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(180deg, #ffffff 0%, #fbfdfb 100%);
+      color:var(--green-1);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:32px;
+    }
+
+    .container{max-width:1100px;margin:0 auto}
+
+    header{
+      display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:26px;
+    }
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{
+      width:64px;height:64px;border-radius:14px;background:linear-gradient(135deg,var(--green-2),#7adf97);display:flex;align-items:center;justify-content:center;box-shadow:var(--card-shadow);
+      color:white;font-weight:700;font-size:20px
+    }
+    h1{font-size:26px;margin:0}
+    p.lead{margin:4px 0 0;color:var(--muted)}
+
+    .search-wrap{display:flex;gap:8px;align-items:center}
+    .search{padding:10px 14px;border-radius:12px;border:1px solid #e6efe7;background:var(--glass);min-width:220px}
+    .btn{background:var(--green-2);color:white;padding:10px 14px;border-radius:12px;border:0;cursor:pointer;font-weight:600}
+
+    .hero{
+      background:linear-gradient(180deg, rgba(47,166,106,0.06), rgba(47,166,106,0.02));
+      border-radius:18px;padding:22px;margin-bottom:22px;display:flex;gap:20px;align-items:center;box-shadow:var(--card-shadow)
+    }
+    .hero-left{flex:1}
+    .hero-right{width:220px;text-align:center}
+    .tag{display:inline-block;background:var(--accent);color:var(--green-1);padding:6px 10px;border-radius:999px;font-weight:700;margin-bottom:10px}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+
+    .card{
+      background:white;border-radius:14px;padding:16px;border:1px solid #f0f6f2;box-shadow:var(--card-shadow);transition:transform .18s ease,box-shadow .18s ease;
+      display:flex;flex-direction:column;gap:10px;align-items:stretch
+    }
+    .card:hover{transform:translateY(-8px);box-shadow:0 18px 40px rgba(15,81,50,0.12)}
+
+    .card-top{display:flex;align-items:center;gap:12px}
+    .thumb{width:64px;height:64px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:30px}
+    .thumb.carrot{background:linear-gradient(135deg,#ffbd4d,#ff8a4d)}
+    .thumb.tomato{background:linear-gradient(135deg,#ff6b6b,#ff3b3b)}
+    .thumb.lettuce{background:linear-gradient(135deg,#9ee89a,#56d36d)}
+    .title{font-weight:700}
+    .meta{color:var(--muted);font-size:13px}
+
+    .price-row{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+    .price{font-weight:800;color:var(--green-1);font-size:18px}
+    .old{color:#9aa39b;text-decoration:line-through;font-weight:600}
+
+    .buy{background:linear-gradient(90deg,var(--green-2),#28b36a);color:white;padding:8px 12px;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+
+    footer{margin-top:28px;padding:18px;border-radius:12px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* responsive tweaks */
+    @media (max-width:520px){
+      header{flex-direction:column;align-items:flex-start}
+      .hero{flex-direction:column;align-items:flex-start}
+      .hero-right{width:100%}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">سبز</div>
+        <div>
+          <h1>خانه سبز</h1>
+          <p class="lead">مزرعهٔ آنلاین شما — تازه، محلی و خوش‌قیمت</p>
+        </div>
+      </div>
+      <div class="search-wrap">
+        <input class="search" placeholder="جستجو در سبزیجات، سالاد و..." aria-label="search">
+        <button class="btn">جستجو</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left">
+        <span class="tag">ارسال رایگان برای سفارش بالای ۵۰ هزارتومان</span>
+        <h2 style="margin:10px 0 6px">تازه‌ها و پیشنهادهای امروز</h2>
+        <p style="margin:0;color:var(--muted)">ما هر روز از کشاورزهای محلی تازه‌ترین محصولات را جمع‌آوری می‌کنیم. انتخاب‌های متنوع با قیمت‌های متغیر برای هر سلیقه.</p>
+      </div>
+      <div class="hero-right">
+        <div style="background:linear-gradient(135deg,#ffffff,#f6fff7);padding:14px;border-radius:12px;border:1px solid #eef9f0">
+          <div style="font-size:28px;font-weight:800;color:var(--green-1)">تخفیف امروز</div>
+          <div style="margin-top:8px;color:var(--muted)">کاهو ارگانیک — <span style="font-weight:800;color:var(--green-2)">۲۰٪</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h3 style="margin-bottom:12px">محصولات محبوب</h3>
+      <div class="grid">
+
+        <!-- Card 1 -->
+        <article class="card">
+          <div class="card-top">
+            <div class="thumb carrot">🥕</div>
+            <div>
+              <div class="title">هویج تازه</div>
+              <div class="meta">مزرعهٔ چالوس — بستهٔ ۵۰۰ گرم</div>
+            </div>
+          </div>
+          <div class="price-row">
+            <div>
+              <div class="price">۲۵,۰۰۰ تومان</div>
+              <div class="meta old">۳۲,۰۰۰ تومان</div>
+            </div>
+            <button class="buy">افزودن به سبد</button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <div class="card-top">
+            <div class="thumb tomato">🍅</div>
+            <div>
+              <div class="title">گوجه‌فرنگی شاخه‌ای</div>
+              <div class="meta">گلخانهٔ کرج — هر کیلو</div>
+            </div>
+          </div>
+          <div class="price-row">
+            <div>
+              <div class="price">۳۴,۵۰۰ تومان / کیلو</div>
+              <div class="meta">قیمت بسته به موجودی متغیر است</div>
+            </div>
+            <button class="buy">افزودن</button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <div class="card-top">
+            <div class="thumb lettuce">🥬</div>
+            <div>
+              <div class="title">کاهوی ارگانیک</div>
+              <div class="meta">مزارع محلی — هر برگ انتخابی</div>
+            </div>
+          </div>
+          <div class="price-row">
+            <div>
+              <div class="price">۱۸,۰۰۰ تومان</div>
+              <div class="meta old">۲۰,۰۰۰ تومان</div>
+            </div>
+            <button class="buy">افزودن</button>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card">
+          <div class="card-top">
+            <div class="thumb" style="background:linear-gradient(135deg,#ffe9a8,#ffd08a)">🍠</div>
+            <div>
+              <div class="title">سیب‌زمینی محلی</div>
+              <div class="meta">بستهٔ ۲ کیلو</div>
+            </div>
+          </div>
+          <div class="price-row">
+            <div>
+              <div class="price">۴۰,۰۰۰ تومان</div>
+              <div class="meta">(قیمت عمده موجود است)</div>
+            </div>
+            <button class="buy">افزودن</button>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="card">
+          <div class="card-top">
+            <div class="thumb" style="background:linear-gradient(135deg,#ffd0f0,#ff9ad6)">🌶️</div>
+            <div>
+              <div class="title">فلفل دلمه‌ای رنگی</div>
+              <div class="meta">مخلوط — هر عدد</div>
+            </div>
+          </div>
+          <div class="price-row">
+            <div>
+              <div class="price">۱۲,۵۰۰ تومان</div>
+              <div class="meta">قیمت‌ها متغیر هستند</div>
+            </div>
+            <button class="buy">افزودن</button>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="card">
+          <div class="card-top">
+            <div class="thumb" style="background:linear-gradient(135deg,#cfe7ff,#92c2ff)">🧄</div>
+            <div>
+              <div class="title">سیر تازه</div>
+              <div class="meta">حبه‌ای / محلی</div>
+            </div>
+          </div>
+          <div class="price-row">
+            <div>
+              <div class="price">۹,۰۰۰ تومان / حبه</div>
+              <div class="meta old">۱۲,۰۰۰ تومان</div>
+            </div>
+            <button class="buy">افزودن</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <footer>
+      © خانه سبز — همه حقوق برای مزرعهٔ محلی محفوظ است. طراحی چشم‌نواز و سفید با رنگ‌های سبز آرامش‌بخش.
+    </footer>
+  </div>
+</body>
+</html>
